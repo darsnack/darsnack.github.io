@@ -20,6 +20,7 @@ R. S. Raju, **K. Daruwalla**, M. Lipasti, *Accelerating Deep Learning with Dynam
 # Conference Publications
 
 R. Fayyazi\*, **K. Daruwalla\***, M. Javadzadeh, *A Control-Theoretic Approximation to Predictive Coding Dynamics*, NeurIPS, December, 2026.
+[ [preprint](https://arxiv.org/pdf/2611.26319) ]
 
 _Oral 🥇_ \
 Y. Wang, L. Aharon, W. Zhu, **K. Daruwalla**, L. Zhang, J. Zou, S. Chettih, H. Hou, L. Paninski, M. R. Whiteway, *BEAST3D: Animal behavioral analysis and neural encoding from multi-view video via Gaussian splatting*, NeurIPS, December, 2026.
