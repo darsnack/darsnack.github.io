@@ -6,8 +6,12 @@ p:not(.quick-links):not(.contact-info) > a, li > a {
     text-decoration-color: rgb(99, 138, 99);
 }
 
+.draft-label {
+    background-color: rgba(99, 138, 99, 0.15);
+}
+
 .giallo-ln {
-    border-right: 1px solid #DEDCD550;
+    border-right: 1px solid rgb(255, 245, 229);;
 }
 
 .note {

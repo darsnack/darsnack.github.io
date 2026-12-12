@@ -7,7 +7,7 @@
     --darkBackground: #202124;
 }
 
-@import url("https://fonts.googleapis.com/css2?family=Recursive:MONO@1&display=swap");
+// @import url("https://fonts.googleapis.com/css2?family=Recursive:MONO@1&display=swap");
 
 @import url("giallo-dark.css") (prefers-color-scheme: dark);
 @import url("giallo-light.css") (prefers-color-scheme: light);
@@ -238,11 +238,14 @@ article .title {
     background: rgba(green, 0.2);
 }
 
+pre.giallo {
+    background-color: transparent;
+}
+
 @media screen {
     @media (prefers-color-scheme: dark) {
         .z-code {
             color: #DBD7CAEE;
-            background-color: #202124;
         }
     }
 }
@@ -251,8 +254,8 @@ article .title {
     line-height: 0.5;
 }
 .giallo-l {
-    font-family: "Recursive";
-    font-size: 75%;
+    font-family: "Berkeley Mono";
+    font-size: 80%;
     display: inline-block;
     min-height: 1lh;
     width: 100%;
